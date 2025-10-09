@@ -1,6 +1,6 @@
 # 2024 Computational Physics – 2 Brownian Motion
 
-This repository contains exercises and exams from the 2024 *Computational Physics* course of the Physics Degree at the University of Zaragoza. The problem statements are written in Spanish, but the code and comments are in English. For more details and examples, [click here](https://aaleta.github.io/teaching/).
+This repository contains exercises and exams from the 2024 *Computational Physics* course of the Physics Degree at the University of Zaragoza. The problem statements are written in Spanish, but the code and comments are in English. For more details and examples, [click here](https://aaleta.github.io/teaching/computational-physics/).
 
 ---
 
